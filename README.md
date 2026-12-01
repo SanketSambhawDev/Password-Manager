@@ -1,24 +1,16 @@
 # 🔐 PYTHON PASSWORD MANAGER
 
-\<h1 align="center">🔒 PASSWORD MANAGER\</h1>
+**Secure. Simple. Yours.**
 
-\<h3 align="center">Secure. Simple. Yours.\</h3>
+A Python-powered CLI application to protect, store, and manage your credentials.
 
-\<p align="center">
-&#x20; A Python-powered CLI application to protect, store, and manage your credentials.
-\</p>
+![Password Manager Animation](./assets/Neon%20Password%20Manager%20UI%20Animation.gif)
 
-\<p align="center">
-&#x20; \<img src="assets/Neon%20Password%20Manager%20UI%20Animation.gif" width="550" alt="Password Manager Animation">
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)">
-&#x20; \<img src="[https://img.shields.io/badge/Encryption-Fernet-brightgreen](https://img.shields.io/badge/Encryption-Fernet-brightgreen)">
-&#x20; \<img src="[https://img.shields.io/badge/Storage-JSON-orange](https://img.shields.io/badge/Storage-JSON-orange)">
-&#x20; \<img src="[https://img.shields.io/badge/Interface-CLI-black](https://img.shields.io/badge/Interface-CLI-black)">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)">
-\</p>
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Encryption](https://img.shields.io/badge/Encryption-Fernet-brightgreen)
+![Storage](https://img.shields.io/badge/Storage-JSON-orange)
+![Interface](https://img.shields.io/badge/Interface-CLI-black)
+![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ---
 
@@ -32,22 +24,25 @@ The project focuses on applying Python fundamentals to a practical application w
 
 ## 🚀 FEATURES
 
-| Feature                   | Description                             |
-| :------------------------ | :-------------------------------------- |
-| 🔑 Master Password        | Create and unlock your personal vault   |
-| 🔒 Encrypted Storage      | Encrypt credential records using Fernet |
-| ➕ Add Credentials         | Save website, username, and password    |
-| 👁️ View Credentials      | Access stored account information       |
-| 🔍 Search Credentials     | Find saved credentials                  |
-| ✏️ Update Credentials     | Modify existing records                 |
-| 🗑️ Delete Credentials    | Remove stored records                   |
-| ⚡ Password Generator      | Generate strong random passwords        |
-| 🔄 Change Master Password | Change password and re-encrypt records  |
-| 🔐 Lock Vault             | Lock the vault when finished            |
+| Feature | Description |
+| :--- | :--- |
+| 🔑 Master Password | Create and unlock your personal vault |
+| 🔒 Encrypted Storage | Encrypt credential records using Fernet |
+| ➕ Add Credentials | Save website, username, and password |
+| 👁️ View Credentials | Access stored account information |
+| 🔍 Search Credentials | Find saved credentials |
+| ✏️ Update Credentials | Modify existing records |
+| 🗑️ Delete Credentials | Remove stored records |
+| ⚡ Password Generator | Generate strong random passwords |
+| 🔄 Change Master Password | Change password and re-encrypt records |
+| 🔐 Lock Vault | Lock the vault when finished |
 
 ## 🧠 TECHNOLOGIES USED
 
-\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)">   \<img src="[https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white](https://img.shields.io/badge/JSON-000000?style=for-the-badge\&logo=json\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Cryptography-Security-green?style=for-the-badge](https://img.shields.io/badge/Cryptography-Security-green?style=for-the-badge)">   \<img src="[https://img.shields.io/badge/Git-GitHub-orange?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Git-GitHub-orange?style=for-the-badge\&logo=github\&logoColor=white)"> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![Cryptography](https://img.shields.io/badge/Cryptography-Security-green?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/Git-GitHub-orange?style=for-the-badge&logo=github&logoColor=white)
 
 - **Python** – Application logic and modular structure
 - **Fernet** – Symmetric encryption
@@ -128,22 +123,4 @@ Building this project helped me practice:
 
 ## ⚠️ DISCLAIMER
 
-This project is developed for educational purposes. It has not undergone a professional security audit and should not be relied upon for storing real-world sensitive credentials.
-
-## 👨‍💻 DEVELOPER
-
-**SANKET SAMBHAW**
-
-Python Developer | Aspiring Backend Developer
-
-
-
----
-
-\<p align="center">
-
-**🔐 YOUR CREDENTIALS. YOUR SECURITY. YOUR CONTROL.**
-
-*Built with Python 💚*
-
-\</p>
+This project is developed for educational purposes. It has not undergone a professional
