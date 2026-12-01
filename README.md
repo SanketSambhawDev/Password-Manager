@@ -1,24 +1,20 @@
 # 🔐 PYTHON PASSWORD MANAGER
 
-<h1 align="center">🔒 PASSWORD MANAGER</h1>
-
 <p align="center">
-  <b>Secure. Simple. Yours.</b>
-  <br>
-  A Python-powered CLI application to protect, store, and manage your credentials.
+
+**Secure. Simple. Yours.**
+
+A Python-powered CLI application to protect, store, and manage your credentials.
+
 </p>
 
-<p align="center">
-  <img src="assets/Neon%20Password%20Manager%20UI%20Animation.gif" width="500" alt="Password Manager Animation">
-</p>
+![Password Manager Animation](assets/Neon%20Password%20Manager%20UI%20Animation.gif)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Encryption-Fernet-brightgreen">
-  <img src="https://img.shields.io/badge/Storage-JSON-orange">
-  <img src="https://img.shields.io/badge/Interface-CLI-black">
-  <img src="https://img.shields.io/badge/Status-Completed-success">
-</p>
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Encryption](https://img.shields.io/badge/Encryption-Fernet-brightgreen)
+![Storage](https://img.shields.io/badge/Storage-JSON-orange)
+![Interface](https://img.shields.io/badge/Interface-CLI-black)
+![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ---
 
@@ -28,7 +24,7 @@
 
 It uses master password protection, key derivation, and Fernet encryption to protect stored credential records.
 
-The project focuses on applying Python fundamentals to a practical application while exploring modular programming and basic security concepts.
+The project applies Python fundamentals to a practical application while exploring modular programming and basic security concepts.
 
 ## 🚀 FEATURES
 
@@ -37,4 +33,15 @@ The project focuses on applying Python fundamentals to a practical application w
 | 🔑 Master Password | Create and unlock your personal vault |
 | 🔒 Encrypted Storage | Encrypt credential records using Fernet |
 | ➕ Add Credentials | Save website, username, and password |
-| 👁️ View Credentials | Access stored
+| 👁️ View Credentials | Access stored account information |
+| 🔍 Search Credentials | Find saved credentials |
+| ✏️ Update Credentials | Modify existing records |
+| 🗑️ Delete Credentials | Remove stored records |
+| ⚡ Password Generator | Generate strong random passwords |
+| 🔄 Change Master Password | Change password and re-encrypt records |
+| 🔐 Lock Vault | Lock the vault when finished |
+
+## 🧠 TECHNOLOGIES USED
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JSON](https://
